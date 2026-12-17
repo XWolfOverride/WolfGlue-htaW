@@ -116,6 +116,7 @@ Repositorio con dos piezas:
   y transparentes (avatar/widget, permiso `overlay`, incompatibles con la barra de titulo propia; DOC/VENTANAS-SIN-MARCO.md) y mensajes propios en
   todos los SO (DOC/MENSAJES.md; hasta entonces, mensaje nativo). Wayland es una excepcion aceptada: `alwaysOnTop` y `setPosition` se ignoran
   alli (mejor esfuerzo, con `Capabilities`), el arrastre por clic si funciona.
+- Ventanas aceleradas (`GlueSurfaceWindow`: Vulkan/OpenGL con alfa sobre el escritorio, para el avatar de Raven): diseno en DOC/VENTANAS-ACELERADAS.md, sin implementar.
 - Evaluado, sin implementar (DOC/HTAW-INTEGRACION.md): icono de cada .htaw en el explorador (descartado por ahora) y
   portables en Linux (.desktop por usuario) y macOS (bundle .app con .icns).
 - macOS y Linux: sin empezar (sin `build.sh` hasta entonces).
